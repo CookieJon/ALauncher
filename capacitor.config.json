@@ -1,0 +1,6 @@
+{
+  "appId": "com.alauncher.launcher",
+  "appName": "ALauncher",
+  "webDir": "src",
+  "bundledWebRuntime": false
+}

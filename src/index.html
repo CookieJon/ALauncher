@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Mum's Launcher</title>
+  <link rel="stylesheet" href="vendor/ionic/ionic.bundle.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <ion-app>
+    <ion-header translucent>
+      <ion-toolbar color="primary">
+        <ion-title>Mum's Launcher</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <ion-content fullscreen class="ion-padding content-wrap">
+      <section class="hero">
+        <h1>One screen for games, photos and audio</h1>
+        <p>Tap a large tile to launch a game, open the photo album, or choose music.</p>
+      </section>
+
+      <section class="section launcher-section">
+        <div class="section-heading">
+          <h2>Games</h2>
+          <p>Tap a game to open it on the tablet.</p>
+        </div>
+        <div id="launcher-grid" class="launcher-grid"></div>
+      </section>
+
+      <section class="section photo-section">
+        <div class="section-heading">
+          <h2>Photos</h2>
+          <p>Browse her favourite photos in a simple album.</p>
+        </div>
+        <ion-button expand="block" id="open-photos" color="secondary">Open Album</ion-button>
+      </section>
+
+      <section class="section music-section">
+        <div class="section-heading">
+          <h2>Music Player</h2>
+          <p>Select a folder, then tap a track to play.</p>
+        </div>
+
+        <ion-item>
+          <ion-label>Music folder</ion-label>
+          <ion-select id="music-folder" interface="popover"></ion-select>
+        </ion-item>
+
+        <ion-list id="track-list" class="track-list"></ion-list>
+
+        <ion-card class="now-playing-card">
+          <ion-card-header>
+            <ion-card-title>Now Playing</ion-card-title>
+            <ion-card-subtitle id="now-playing-title">No track selected</ion-card-subtitle>
+          </ion-card-header>
+        </ion-card>
+
+        <div class="player-buttons">
+          <ion-button id="play-btn" expand="block" color="primary">Play</ion-button>
+          <ion-button id="stop-btn" expand="block" fill="outline" color="medium">Stop</ion-button>
+          <ion-button id="next-btn" expand="block" fill="clear" color="success">Next</ion-button>
+        </div>
+      </section>
+    </ion-content>
+
+    <ion-modal id="photo-modal">
+      <ion-header translucent>
+        <ion-toolbar>
+          <ion-title>Photo Album</ion-title>
+          <ion-buttons slot="end">
+            <ion-button id="close-photos">Close</ion-button>
+          </ion-buttons>
+        </ion-toolbar>
+      </ion-header>
+      <ion-content class="ion-padding">
+        <div id="photo-list" class="photo-list"></div>
+      </ion-content>
+    </ion-modal>
+  </ion-app>
+
+  <script type="module" src="vendor/ionic/ionic.esm.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

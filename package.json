@@ -1,0 +1,22 @@
+{
+  "name": "alauncher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx http-server src -p 8100",
+    "install": "npm run prepare:vendor",
+    "prepare:vendor": "node ./scripts/prepare-vendor.js",
+    "sync": "npx cap sync",
+    "add:android": "npx cap add android",
+    "open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@ionic/core": "^7.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.3.3",
+    "@capacitor/core": "^5.0.0",
+    "http-server": "^14.1.1"
+  }
+}
